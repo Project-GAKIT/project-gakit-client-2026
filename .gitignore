@@ -47,7 +47,6 @@ graphify-out/
 # Derived from committed source bundles by dev/build/postinstall.
 /public/data/scenario-assets/
 
-# Local agent instructions and generated implementation notes
+# Local agent instructions
 AGENTS.md
 CLAUDE.md
-/docs/**/*.md
